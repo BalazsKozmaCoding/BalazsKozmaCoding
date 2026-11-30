@@ -5,7 +5,7 @@
 Tools to oversee the work of AI agents.
 
 - **[gibraltar](https://github.com/BalazsKozmaCoding/gibraltar)**: the changes a coding agent makes to your computer outside a repository become recorded changesets. You can look them up, apply them again on a new machine and, in most cases, undo them.
-- **[ai-transparency](https://github.com/BalazsKozmaCoding/ai-transparency)**: a short line you can put under a document's title. It shows which steps of its writing a person did and which an AI did.
+- **[ai-transparency](https://github.com/BalazsKozmaCoding/ai-transparency)**: a short line you can put under a document's title. It shows whether a person or an AI wrote, reviewed and approved the document.
 
 ## Linux desktop
 
