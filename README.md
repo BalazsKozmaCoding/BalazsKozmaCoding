@@ -1,4 +1,4 @@
-# My public repositories, by topic
+# Public repositories I work on, grouped by topic
 
 ## AI oversight
 
