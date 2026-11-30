@@ -2,7 +2,7 @@
 
 ## AI oversight
 
-Tools that let a person see and check what an AI did.
+Tools to oversee the work of AI agents.
 
 - **[gibraltar](https://github.com/BalazsKozmaCoding/gibraltar)**: the changes a coding agent makes to your computer outside a repository become recorded changesets. You can look them up, apply them again on a new machine and, in most cases, undo them.
 - **[ai-transparency](https://github.com/BalazsKozmaCoding/ai-transparency)**: a short line under a document's title that shows which steps of its writing a person did and which an AI did.
