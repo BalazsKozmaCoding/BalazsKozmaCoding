@@ -1,4 +1,4 @@
-<sub>(**[AI transparency](https://github.com/BalazsKozmaCoding/ai-transparency):** proposed by <img src="img/human.svg" alt="human" align="absmiddle"> · drafted by <img src="img/ai.svg" alt="AI" align="absmiddle"> · reviewed by — · approved by —)</sub>
+# My public repositories, by topic
 
 ## AI oversight
 
